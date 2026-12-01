@@ -12,11 +12,6 @@ A classic Asteroids arcade game built with Python and Pygame with modern feature
   - **Shield**: Blocks one asteroid hit
   - **Rapid Fire**: Increased shooting speed for 2.5 seconds
   - **Invincibility**: Pass through asteroids for 2.5 seconds
-- Progressive asteroid splitting
-- Score tracking and event logging
-- 60 FPS gameplay
-- open-source
-- nice background
 
 ## Requirements
 
